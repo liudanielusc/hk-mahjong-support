@@ -1,6 +1,6 @@
-# HK Mahjong — support site
+# Lucky Faan Mahjong — support site
 
-Public pages for the HK Mahjong iPhone app, served by GitHub Pages:
+Public pages for the Lucky Faan Mahjong iPhone app, served by GitHub Pages:
 
 - About: https://liudanielusc.github.io/hk-mahjong-support/
 - Support (App Store "Support URL"): https://liudanielusc.github.io/hk-mahjong-support/support/
